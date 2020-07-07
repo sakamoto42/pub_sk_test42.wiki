@@ -1,3 +1,2 @@
-Welcome to the pub_sk_test42 wiki!<BR>
+Welcome to the pub_sk_test42 wiki!
 Test
-[Help](https://docs.github.com/en/github)
